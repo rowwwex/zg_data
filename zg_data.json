@@ -1,6 +1,8 @@
 {
   "users": {},
-  "banners": {},
+  "banners": {
+    "7545659890": "https:\/\/pin.it\/5VX3UUNES"
+  },
   "banned_banners": [],
   "revoked_admins": []
 }
