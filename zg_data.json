@@ -1,8 +1,9 @@
 {
-  "users": {},
-  "banners": {
-    "7545659890": "https:\/\/pin.it\/5VX3UUNES"
+  "users": {
+    "7329341988": "zetragram"
   },
-  "banned_banners": [],
-  "revoked_admins": []
+  "banners": {
+    "7545659890": "https://pin.it/5VX3UUNES"
+  },
+  "banned_banners": []
 }
