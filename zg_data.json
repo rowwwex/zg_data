@@ -3,6 +3,8 @@
     "7545659890": "dev",
     "7329341988": "zetragram"
   },
-  "banners": {},
+  "banners": {
+    "7329341988": "https://raw.https://githubusercontent.comrowwwex/zg_data/main/banners/7329341988.jpg"
+  },
   "banned_banners": []
 }
